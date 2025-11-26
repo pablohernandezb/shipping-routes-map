@@ -1,0 +1,350 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.66670918184774,
+          10.20473317148649
+        ]
+      },
+      "id": 1,
+      "type": "Feature",
+      "properties": {
+        "fid": 1,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto La Cruz",
+        "objectid": 1,
+        "keykey": 1150
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.30790302141288,
+          8.970599428151441
+        ]
+      },
+      "id": 2,
+      "type": "Feature",
+      "properties": {
+        "fid": 2,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Nuevo",
+        "objectid": 2,
+        "keykey": 1232
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.83905858454773,
+          7.496952636709924
+        ]
+      },
+      "id": 3,
+      "type": "Feature",
+      "properties": {
+        "fid": 3,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Vivas",
+        "objectid": 3,
+        "keykey": 9932
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.95875728952377,
+          12.172828419127153
+        ]
+      },
+      "id": 4,
+      "type": "Feature",
+      "properties": {
+        "fid": 4,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Escondido",
+        "objectid": 4,
+        "keykey": 10186
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.46180198559989,
+          9.065847705529505
+        ]
+      },
+      "id": 5,
+      "type": "Feature",
+      "properties": {
+        "fid": 5,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto de Palo",
+        "objectid": 5,
+        "keykey": 10296
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.18218658109816,
+          10.091283098129544
+        ]
+      },
+      "id": 6,
+      "type": "Feature",
+      "properties": {
+        "fid": 6,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Unare",
+        "objectid": 6,
+        "keykey": 12764
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.4020529570494,
+          10.52576129819368
+        ]
+      },
+      "id": 7,
+      "type": "Feature",
+      "properties": {
+        "fid": 7,
+        "nu_tipo_po": 2,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Maya",
+        "objectid": 7,
+        "keykey": 13651
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.34427165429494,
+          10.526686309324267
+        ]
+      },
+      "id": 8,
+      "type": "Feature",
+      "properties": {
+        "fid": 8,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Cruz",
+        "objectid": 8,
+        "keykey": 13654
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.05843283223932,
+          10.865853659856613
+        ]
+      },
+      "id": 9,
+      "type": "Feature",
+      "properties": {
+        "fid": 9,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Guamache",
+        "objectid": 9,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.72734419857708,
+          8.33738445335446
+        ]
+      },
+      "id": 10,
+      "type": "Feature",
+      "properties": {
+        "fid": 10,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Capitania de Puerto Ciudad Guayana",
+        "objectid": 10,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.60438477932422,
+          10.63829810514055
+        ]
+      },
+      "id": 11,
+      "type": "Feature",
+      "properties": {
+        "fid": 11,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto de Maracaibo",
+        "objectid": 11,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.21247995478863,
+          11.670068081874284
+        ]
+      },
+      "id": 12,
+      "type": "Feature",
+      "properties": {
+        "fid": 12,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Guaranao",
+        "objectid": 12,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.00243918522678,
+          10.477629997430292
+        ]
+      },
+      "id": 13,
+      "type": "Feature",
+      "properties": {
+        "fid": 13,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Cabello",
+        "objectid": 13,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.06649436522594,
+          9.466350239366488
+        ]
+      },
+      "id": 14,
+      "type": "Feature",
+      "properties": {
+        "fid": 14,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto La Ceiba",
+        "objectid": 14,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.93285210347206,
+          10.60137464605222
+        ]
+      },
+      "id": 15,
+      "type": "Feature",
+      "properties": {
+        "fid": 15,
+        "nu_tipo_po": 1,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto La Guaira",
+        "objectid": 15,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.06182919524197,
+          10.863104280681261
+        ]
+      },
+      "id": 16,
+      "type": "Feature",
+      "properties": {
+        "fid": 16,
+        "nu_tipo_po": 0,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Internacional el Guamache",
+        "objectid": 16,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.59166666646726,
+          10.244999997494332
+        ]
+      },
+      "id": 17,
+      "type": "Feature",
+      "properties": {
+        "fid": 17,
+        "nu_tipo_po": 0,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto de Guanta",
+        "objectid": 17,
+        "keykey": 0.0
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.64925616363723,
+          10.213368329700508
+        ]
+      },
+      "id": 18,
+      "type": "Feature",
+      "properties": {
+        "fid": 18,
+        "nu_tipo_po": 0,
+        "tipo": "Puerto",
+        "nomcenpob": "Puerto Comercial Eulalia Buroz",
+        "objectid": 20,
+        "keykey": 0.0
+      }
+    }
+  ],
+  "type": "FeatureCollection",
+  "properties": {
+    "exceededTransferLimit": false
+  }
+}
